@@ -1,0 +1,6 @@
+screen_id,theatre_id,screen_number,seating_capacity
+1,1,1,200
+2,1,2,150
+3,2,1,180
+4,3,2,200
+5,3,4,250
